@@ -1,0 +1,6 @@
+{
+  "name": "JOUD AI 2050",
+  "description": "مساعد ذكاء اصطناعي عربي بواجهة سوداء مستقبلية ولمسات خضراء سيبرانية، يدعم Gemini السحابي والوضع المحلي والإدخال الصوتي وإدارة المحادثات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

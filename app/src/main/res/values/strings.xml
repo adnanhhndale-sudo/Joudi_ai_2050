@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JOUD AI 2050</string>
+    <string name="brand_subtitle">مساعدك الذكي لعام 2050</string>
+
+    <!-- Modes -->
+    <string name="mode_online">أونلاين</string>
+    <string name="mode_offline">محلي</string>
+    <string name="mode_online_full">Gemini السحابي</string>
+    <string name="mode_offline_full">الوضع المحلي على الجهاز</string>
+    <string name="status_connected">متصل</string>
+    <string name="status_disconnected">لا يوجد إنترنت</string>
+
+    <!-- Drawer & Conversations -->
+    <string name="drawer_title">المحادثات</string>
+    <string name="new_chat">محادثة جديدة</string>
+    <string name="search_conversations">ابحث في المحادثات…</string>
+    <string name="group_pinned">مثبتة</string>
+    <string name="group_today">اليوم</string>
+    <string name="group_yesterday">أمس</string>
+    <string name="group_older">أقدم</string>
+    <string name="no_conversations_yet">لا توجد محادثات محفوظة بعد</string>
+    <string name="no_search_results">لا توجد نتائج مطابقة للبحث</string>
+    <string name="pin_chat">تثبيت المحادثة</string>
+    <string name="unpin_chat">إلغاء التثبيت</string>
+    <string name="rename_chat">إعادة التسمية</string>
+    <string name="delete_chat">حذف المحادثة</string>
+    <string name="clear_all_chats">مسح جميع المحادثات</string>
+    <string name="confirm_delete">حذف</string>
+    <string name="confirm_save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="rename_dialog_title">إعادة تسمية المحادثة</string>
+    <string name="rename_hint">اكتب عنوان المحادثة الجديد</string>
+    <string name="clear_all_dialog_title">مسح جميع المحادثات؟</string>
+    <string name="clear_all_dialog_body">سيتم حذف سجل المحادثات بالكامل من هذا الجهاز ولا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="delete_dialog_title">حذف المحادثة؟</string>
+    <string name="delete_dialog_body">هل تريد حذف هذه المحادثة وجميع رسائلها نهائياً؟</string>
+    <string name="chat_deleted">تم حذف المحادثة</string>
+
+    <!-- Chat Input & Actions -->
+    <string name="input_placeholder_online">اكتب رسالتك لـ JOUD AI 2050…</string>
+    <string name="input_placeholder_offline">اكتب أمراً للمعالج المحلي…</string>
+    <string name="send_message">إرسال الرسالة</string>
+    <string name="stop_generation">إيقاف التوليد</string>
+    <string name="voice_input">إدخال صوتي</string>
+    <string name="voice_stop">إيقاف الاستماع</string>
+    <string name="voice_listening">أستمع إليك الآن… تحدّث بالعربية</string>
+    <string name="copy_message">نسخ</string>
+    <string name="copied_snackbar">تم نسخ النص إلى الحافظة</string>
+    <string name="code_copied">تم نسخ الكود</string>
+    <string name="share_message">مشاركة</string>
+    <string name="regenerate_message">إعادة التوليد</string>
+    <string name="read_aloud">قراءة صوتية</string>
+    <string name="stop_reading">إيقاف القراءة</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="switch_to_offline">التبديل إلى الوضع المحلي</string>
+    <string name="switch_to_online">التبديل إلى Gemini</string>
+
+    <!-- Empty State -->
+    <string name="welcome_title">كيف أساعدك اليوم؟</string>
+    <string name="welcome_subtitle_online">متصل عبر Firebase AI Logic بمحرك Gemini السحابي</string>
+    <string name="welcome_subtitle_offline">تعمل الآن بالمعالج المحلي داخل الجهاز دون الحاجة للإنترنت</string>
+    <string name="prompt_chip_1_title">تصميم خطة ذكية</string>
+    <string name="prompt_chip_1_text">ضع لي خطة عملية لتعلّم تطوير تطبيقات أندرويد بـ Kotlin خلال 30 يوماً</string>
+    <string name="prompt_chip_2_title">كتابة كود احترافي</string>
+    <string name="prompt_chip_2_text">اكتب دالة Kotlin نظيفة لحساب مؤشر الأداء مع شرح مبسّط بالعربية</string>
+    <string name="prompt_chip_3_title">تلخيص وتحليل</string>
+    <string name="prompt_chip_3_text">ما أبرز تقنيات الذكاء الاصطناعي المتوقعة بحلول عام 2050؟</string>
+    <string name="prompt_chip_4_title">فحص الوضع المحلي</string>
+    <string name="prompt_chip_4_text">ما حالة جاهزية جهازي لتشغيل نماذج الذكاء الاصطناعي دون إنترنت؟</string>
+
+    <!-- Errors & Banners -->
+    <string name="banner_offline_online_mode">لا يوجد اتصال بالإنترنت حالياً. يمكنك إعادة المحاولة عند الاتصال أو التبديل إلى الوضع المحلي.</string>
+    <string name="err_no_internet">لا يوجد اتصال بالإنترنت. يرجى التحقق من الشبكة أو التبديل إلى الوضع المحلي.</string>
+    <string name="err_timeout">انتهت مهلة الاستجابة من الخادم. يرجى المحاولة مرة أخرى.</string>
+    <string name="err_quota">تم تجاوز حد الطلبات مؤقتاً. انتظر قليلاً ثم أعد المحاولة.</string>
+    <string name="err_app_check">تعذر التحقق الأمني من التطبيق (App Check). تأكد من اتصال الإنترنت وإعدادات المشروع.</string>
+    <string name="err_empty_response">أعاد النموذج استجابة فارغة. جرّب صياغة سؤالك بشكل مختلف.</string>
+    <string name="err_mic_permission">يلزم منح إذن الميكروفون لاستخدام الإدخال الصوتي.</string>
+    <string name="err_speech_unavailable">خدمة التعرف على الصوت غير متاحة على هذا الجهاز.</string>
+    <string name="err_speech_no_match">لم أتمكن من سماع الكلام بوضوح. حاول التحدث مجدداً.</string>
+    <string name="err_speech_network">يتطلب التعرف على الصوت اتصالاً بالإنترنت على هذا الجهاز.</string>
+    <string name="err_tts_unavailable">محرك القراءة الصوتية غير متوفر على هذا الجهاز.</string>
+
+    <!-- Settings & Offline Model Sheet -->
+    <string name="settings_title">إعدادات المحرك</string>
+    <string name="settings_engine_section">وضع الذكاء الاصطناعي</string>
+    <string name="settings_online_desc">محادثات متقدمة ومتدفقة عبر Firebase AI Logic (gemini-4-hydrogen مع احتياطي gemini-3.5-flash-lite)</string>
+    <string name="settings_offline_desc">أدوات مساعدة محلية على الجهاز ومستعد لاستقبال نموذج LLM محلي (.task / .gguf)</string>
+    <string name="settings_device_section">جاهزية الجهاز للنموذج المحلي</string>
+    <string name="settings_import_model">تحديد ملف نموذج محلي (.task / .gguf)</string>
+    <string name="settings_clear_model">إزالة مرجع النموذج</string>
+    <string name="settings_voice_section">لغة الإدخال الصوتي</string>
+    <string name="settings_network_label">حالة الشبكة</string>
+    <string name="settings_privacy_note">الأمان: لا يتم تضمين أي مفاتيح API داخل الكود المصدري. تتم المصادقة عبر Firebase App Check.</string>
+    <string name="settings_danger_zone">إدارة البيانات</string>
+    <string name="model_not_installed">لا يوجد ملف أوزان LLM محلي محمّل حالياً</string>
+    <string name="model_reference_saved">تم ربط ملف النموذج المحلي (جاهز لمحرك LiteRT)</string>
+    <string name="cd_open_drawer">فتح قائمة المحادثات</string>
+    <string name="cd_open_settings">فتح إعدادات المحرك</string>
+    <string name="cd_joud_core">شعار JOUD AI 2050 العصبي</string>
+    <string name="cd_more_options">خيارات المحادثة</string>
+    <string name="cd_close">إغلاق</string>
+    <string name="cd_copy_code">نسخ الكود</string>
+    <string name="disclaimer_footer">قد تُخطئ إجابات الذكاء الاصطناعي. تحقّق من المعلومات المهمة.</string>
+</resources>

@@ -1,0 +1,58 @@
+package com.example.data.local
+
+import androidx.room.Dao
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import kotlinx.coroutines.flow.Flow
+
+@Dao
+interface JoudDao {
+    @Query("SELECT * FROM conversations ORDER BY isPinned DESC, updatedAt DESC")
+    fun observeConversations(): Flow<List<ConversationEntity>>
+
+    @Query("SELECT * FROM conversations WHERE id = :conversationId LIMIT 1")
+    suspend fun getConversationById(conversationId: Long): ConversationEntity?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertConversation(conversation: ConversationEntity): Long
+
+    @Query("UPDATE conversations SET title = :title, updatedAt = :updatedAt WHERE id = :conversationId")
+    suspend fun renameConversation(conversationId: Long, title: String, updatedAt: Long)
+
+    @Query("UPDATE conversations SET isPinned = :isPinned WHERE id = :conversationId")
+    suspend fun setConversationPinned(conversationId: Long, isPinned: Boolean)
+
+    @Query("UPDATE conversations SET updatedAt = :updatedAt, lastMode = :lastMode WHERE id = :conversationId")
+    suspend fun touchConversation(conversationId: Long, updatedAt: Long, lastMode: String)
+
+    @Query("DELETE FROM conversations WHERE id = :conversationId")
+    suspend fun deleteConversation(conversationId: Long)
+
+    @Query("DELETE FROM conversations")
+    suspend fun deleteAllConversations()
+
+    @Query("SELECT * FROM messages WHERE conversationId = :conversationId ORDER BY timestamp ASC, id ASC")
+    fun observeMessages(conversationId: Long): Flow<List<MessageEntity>>
+
+    @Query("SELECT * FROM messages WHERE conversationId = :conversationId ORDER BY timestamp ASC, id ASC")
+    suspend fun getMessagesSnapshot(conversationId: Long): List<MessageEntity>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertMessage(message: MessageEntity): Long
+
+    @Query(
+        "UPDATE messages SET content = :content, isError = :isError, errorDetail = :errorDetail, " +
+            "modelTag = :modelTag WHERE id = :messageId"
+    )
+    suspend fun updateMessage(
+        messageId: Long,
+        content: String,
+        isError: Boolean,
+        errorDetail: String?,
+        modelTag: String?
+    )
+
+    @Query("DELETE FROM messages WHERE id = :messageId")
+    suspend fun deleteMessage(messageId: Long)
+}
